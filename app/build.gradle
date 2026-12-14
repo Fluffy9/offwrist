@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'app.bandrelay'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'app.bandrelay'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '0.1.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+// Deliberately no third-party libraries: the only dependency is the band
+// vendor's BLE protocol jar (a local file, not downloaded).
+dependencies {
+    implementation files('libs/2208sdk17.0.jar')
+}

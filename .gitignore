@@ -1,0 +1,19 @@
+# Builds
+build/
+build-*/
+app/build/
+.gradle/
+.idea/
+*.iml
+local.properties
+__pycache__/
+
+# Band vendor jar: not redistributable as far as we know; put your copy in app/libs/
+app/libs/*.jar
+
+# Secrets and recordings
+key.txt
+*.key
+.env
+*.qbrec
+*.qb1.txt

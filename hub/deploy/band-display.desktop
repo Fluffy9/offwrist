@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Hub Screen
+Exec=/data/home/qnxuser/projects/qnx/bin/qb_display
+Icon=/usr/share/icons/qnx/computer_large_coral.png
+Singleton=Y
+Categories=Utilities

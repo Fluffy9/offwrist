@@ -1,0 +1,23 @@
+# Create .env next to this file containing:  DEBUG_TOKEN=<a long random string>
+# Adjust the three values marked CHANGE to match your Traefik setup.
+services:
+  receiver:
+    build: .
+    environment:
+      DEBUG_TOKEN: ${DEBUG_TOKEN:?set DEBUG_TOKEN in .env}
+    volumes:
+      - ./logs:/data
+    restart: unless-stopped
+    networks:
+      - traefik                                   # CHANGE: your Traefik network name
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=traefik            # CHANGE: same network name
+      - traefik.http.routers.bandlog.rule=Host(`health.example.com`)
+      - traefik.http.routers.bandlog.entrypoints=websecure    # CHANGE: your HTTPS entrypoint
+      - traefik.http.routers.bandlog.tls.certresolver=letsencrypt   # CHANGE: your resolver, or remove this line if the cert comes from a file
+      - traefik.http.services.bandlog.loadbalancer.server.port=8080
+
+networks:
+  traefik:
+    external: true

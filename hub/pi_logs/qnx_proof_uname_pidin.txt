@@ -1,0 +1,10 @@
+=== uname -a ===
+QNX qnxpi 8.0.0 2026/06/05-16:21:14EDT RaspberryPi4B aarch64le
+
+=== pidin ar | grep qb_ ===
+ 1318928 /data/home/qnxuser/projects/qnx/bin/qb_display 
+ 2748455 /data/home/qnxuser/projects/qnx/bin/qb_super --bin /data/home/qnxuser/projects/qnx/bin --key-file /data/home/qnxuser/projects/qnx/bin/key.txt --listen 5555 --http 8080 
+ 2785325 /data/home/qnxuser/projects/qnx/bin/qb_alarm 
+ 2793519 /data/home/qnxuser/projects/qnx/bin/qb_input --listen 5555 --key-file /data/home/qnxuser/projects/qnx/bin/key.txt 
+ 2797620 /data/home/qnxuser/projects/qnx/bin/qb_http --listen 8080 
+ 2961454 /data/home/qnxuser/projects/qnx/bin/qb_analyzer 

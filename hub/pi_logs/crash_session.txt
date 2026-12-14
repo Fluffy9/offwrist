@@ -1,0 +1,50 @@
+===== qbctl status =====
+alarm:    OK (none) sounding=0 armed=1 changes=5 last_change=107.2s ago status_age=113ms
+analyzer: on-wrist (-) link=up hr=82 steps=386
+          skin temperature 36.0 C
+
+===== processes =====
+ 1318928 /data/home/qnxuser/projects/qnx/bin/qb_display 
+ 2748455 /data/home/qnxuser/projects/qnx/bin/qb_super --bin /data/home/qnxuser/projects/qnx/bin --key-file /data/home/qnxuser/projects/qnx/bin/key.txt --listen 5555 --http 8080 
+ 2785325 /data/home/qnxuser/projects/qnx/bin/qb_alarm 
+ 2793519 /data/home/qnxuser/projects/qnx/bin/qb_input --listen 5555 --key-file /data/home/qnxuser/projects/qnx/bin/key.txt 
+ 2797620 /data/home/qnxuser/projects/qnx/bin/qb_http --listen 8080 
+ 2961454 /data/home/qnxuser/projects/qnx/bin/qb_analyzer 
+
+===== crash-relevant lines =====
+001959.935 INFO  super    start pid=2748455 bin=/data/home/qnxuser/projects/qnx/bin
+001959.936 INFO  super    child_start name=alarm pid=2785325 restarts=0
+001960.039 INFO  super    child_start name=analyzer pid=2789422 restarts=0
+001960.141 INFO  super    child_start name=input pid=2793519 restarts=0
+001960.243 INFO  super    child_start name=http pid=2797620 restarts=0
+001967.724 INFO  analyzer on_wrist hr=86 temp_c10=361
+001967.724 INFO  alarm    level_change from=WAITING to=OK reason=none
+002088.354 WARN  analyzer off_wrist reason=temperature hr=100 temp_c10=319
+002088.354 WARN  alarm    level_change from=OK to=ALARM reason=off-wrist-temperature
+002088.355 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=0
+002090.438 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=2084
+002091.405 ERROR super    child_died name=analyzer pid=2789422 signal=9 ran_ms=131366
+002091.457 INFO  super    child_start name=analyzer pid=2961454 restarts=1
+002092.457 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=4103
+002094.091 WARN  analyzer off_wrist reason=temperature hr=100 temp_c10=318
+002094.468 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=6114
+002096.543 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=8189
+002098.626 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=10272
+002100.629 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=12275
+002102.665 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=14311
+002104.672 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=16318
+002106.743 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=18389
+002108.746 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=20392
+002110.776 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=22422
+002112.847 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=24493
+002114.925 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=26571
+002116.949 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=28595
+002118.961 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=30607
+002121.031 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=32677
+002123.034 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=34680
+002125.062 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=36708
+002127.062 INFO  analyzer on_wrist hr=90 temp_c10=360
+002127.062 INFO  alarm    level_change from=ALARM to=OK reason=none
+002616.684 WARN  alarm    level_change from=OK to=ALARM reason=analyzer-lost
+002616.687 WARN  alarm    ALARM_SOUNDING reason=analyzer-lost since_ms=0
+002616.689 INFO  alarm    level_change from=ALARM to=OK reason=none

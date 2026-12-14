@@ -1,0 +1,528 @@
+001959.935 INFO  super    start pid=2748455 bin=/data/home/qnxuser/projects/qnx/bin
+001959.936 INFO  super    child_start name=alarm pid=2785325 restarts=0
+001959.940 INFO  alarm    start watchdog_ms=1000 grace_ms=3000 escalate_ms=0 pid=2785325
+001960.039 INFO  super    child_start name=analyzer pid=2789422 restarts=0
+001960.044 INFO  analyzer start pid=2789422
+001960.044 INFO  analyzer sources local_test_readings=refused
+001960.092 INFO  analyzer stats readings=0 state=unknown link=up dropped_msgs=0
+001960.141 INFO  super    child_start name=input pid=2793519 restarts=0
+001960.147 INFO  input    listening port=5555 pid=2793519
+001960.243 INFO  super    child_start name=http pid=2797620 restarts=0
+001960.248 INFO  http     listening port=8080 pid=2797620
+001961.789 INFO  input    peer_connected ip=10.34.116.11
+001967.724 INFO  analyzer on_wrist hr=86 temp_c10=361
+001967.724 INFO  alarm    level_change from=WAITING to=OK reason=none
+001970.102 INFO  analyzer stats readings=8 state=on-wrist link=up dropped_msgs=0
+001970.174 INFO  input    stats ok=8 format=0 signature=0 replay=0 ignored=0 too_long=0
+001980.110 INFO  analyzer stats readings=18 state=on-wrist link=up dropped_msgs=0
+001980.308 INFO  input    stats ok=18 format=0 signature=0 replay=0 ignored=0 too_long=0
+001990.140 INFO  analyzer stats readings=28 state=on-wrist link=up dropped_msgs=0
+001990.339 INFO  input    stats ok=28 format=0 signature=0 replay=0 ignored=0 too_long=0
+002000.153 INFO  analyzer stats readings=38 state=on-wrist link=up dropped_msgs=0
+002000.375 INFO  input    stats ok=38 format=0 signature=0 replay=0 ignored=0 too_long=0
+002010.170 INFO  analyzer stats readings=48 state=on-wrist link=up dropped_msgs=0
+002010.421 INFO  input    stats ok=48 format=0 signature=0 replay=0 ignored=0 too_long=0
+002020.197 INFO  analyzer stats readings=58 state=on-wrist link=up dropped_msgs=0
+002020.460 INFO  input    stats ok=59 format=0 signature=0 replay=0 ignored=0 too_long=0
+002030.212 INFO  analyzer stats readings=68 state=on-wrist link=up dropped_msgs=0
+002030.594 INFO  input    stats ok=69 format=0 signature=0 replay=0 ignored=0 too_long=0
+002040.225 INFO  analyzer stats readings=79 state=on-wrist link=up dropped_msgs=0
+002040.627 INFO  input    stats ok=79 format=0 signature=0 replay=0 ignored=0 too_long=0
+002050.253 INFO  analyzer stats readings=88 state=on-wrist link=up dropped_msgs=0
+002050.769 INFO  input    stats ok=89 format=0 signature=0 replay=0 ignored=0 too_long=0
+002060.266 INFO  analyzer stats readings=98 state=on-wrist link=up dropped_msgs=0
+002060.820 INFO  input    stats ok=99 format=0 signature=0 replay=0 ignored=0 too_long=0
+002070.278 INFO  analyzer stats readings=109 state=on-wrist link=up dropped_msgs=0
+002070.830 INFO  input    stats ok=109 format=0 signature=0 replay=0 ignored=0 too_long=0
+002080.304 INFO  analyzer stats readings=119 state=on-wrist link=up dropped_msgs=0
+002080.964 INFO  input    stats ok=119 format=0 signature=0 replay=0 ignored=0 too_long=0
+002088.354 WARN  analyzer off_wrist reason=temperature hr=100 temp_c10=319
+002088.354 WARN  alarm    level_change from=OK to=ALARM reason=off-wrist-temperature
+002088.355 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=0
+002090.331 INFO  analyzer stats readings=129 state=OFF-WRIST link=up dropped_msgs=0
+002090.438 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=2084
+002090.999 INFO  input    stats ok=129 format=0 signature=0 replay=0 ignored=0 too_long=0
+002091.405 ERROR super    child_died name=analyzer pid=2789422 signal=9 ran_ms=131366
+002091.457 INFO  super    child_start name=analyzer pid=2961454 restarts=1
+002091.460 INFO  analyzer start pid=2961454
+002091.460 INFO  analyzer sources local_test_readings=refused
+002091.511 INFO  analyzer stats readings=0 state=unknown link=up dropped_msgs=0
+002092.457 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=4103
+002094.091 WARN  analyzer off_wrist reason=temperature hr=100 temp_c10=318
+002094.468 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=6114
+002096.543 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=8189
+002098.626 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=10272
+002100.629 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=12275
+002101.030 INFO  input    stats ok=139 format=0 signature=0 replay=0 ignored=0 too_long=0
+002101.512 INFO  analyzer stats readings=10 state=OFF-WRIST link=up dropped_msgs=0
+002102.665 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=14311
+002104.672 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=16318
+002106.743 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=18389
+002108.746 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=20392
+002110.776 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=22422
+002111.069 INFO  input    stats ok=149 format=0 signature=0 replay=0 ignored=0 too_long=0
+002111.534 INFO  analyzer stats readings=20 state=OFF-WRIST link=up dropped_msgs=0
+002112.847 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=24493
+002114.925 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=26571
+002116.949 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=28595
+002118.961 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=30607
+002121.031 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=32677
+002121.101 INFO  input    stats ok=159 format=0 signature=0 replay=0 ignored=0 too_long=0
+002121.566 INFO  analyzer stats readings=30 state=OFF-WRIST link=up dropped_msgs=0
+002123.034 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=34680
+002125.062 WARN  alarm    ALARM_SOUNDING reason=off-wrist-temperature since_ms=36708
+002127.062 INFO  analyzer on_wrist hr=90 temp_c10=360
+002127.062 INFO  alarm    level_change from=ALARM to=OK reason=none
+002131.139 INFO  input    stats ok=169 format=0 signature=0 replay=0 ignored=0 too_long=0
+002131.577 INFO  analyzer stats readings=40 state=on-wrist link=up dropped_msgs=0
+002141.172 INFO  input    stats ok=179 format=0 signature=0 replay=0 ignored=0 too_long=0
+002141.579 INFO  analyzer stats readings=50 state=on-wrist link=up dropped_msgs=0
+002151.308 INFO  input    stats ok=189 format=0 signature=0 replay=0 ignored=0 too_long=0
+002151.611 INFO  analyzer stats readings=60 state=on-wrist link=up dropped_msgs=0
+002161.468 INFO  input    stats ok=200 format=0 signature=0 replay=0 ignored=0 too_long=0
+002161.616 INFO  analyzer stats readings=70 state=on-wrist link=up dropped_msgs=0
+002171.479 INFO  input    stats ok=209 format=0 signature=0 replay=0 ignored=0 too_long=0
+002171.656 INFO  analyzer stats readings=79 state=on-wrist link=up dropped_msgs=0
+002181.536 INFO  input    stats ok=220 format=0 signature=0 replay=0 ignored=0 too_long=0
+002181.676 INFO  analyzer stats readings=90 state=on-wrist link=up dropped_msgs=0
+002191.556 INFO  input    stats ok=229 format=0 signature=0 replay=0 ignored=0 too_long=0
+002191.680 INFO  analyzer stats readings=99 state=on-wrist link=up dropped_msgs=0
+002201.691 INFO  input    stats ok=239 format=0 signature=0 replay=0 ignored=0 too_long=0
+002201.709 INFO  analyzer stats readings=110 state=on-wrist link=up dropped_msgs=0
+002211.719 INFO  analyzer stats readings=120 state=on-wrist link=up dropped_msgs=0
+002211.741 INFO  input    stats ok=250 format=0 signature=0 replay=0 ignored=0 too_long=0
+002221.721 INFO  analyzer stats readings=130 state=on-wrist link=up dropped_msgs=0
+002221.875 INFO  input    stats ok=260 format=0 signature=0 replay=0 ignored=0 too_long=0
+002231.721 INFO  analyzer stats readings=140 state=on-wrist link=up dropped_msgs=0
+002231.908 INFO  input    stats ok=270 format=0 signature=0 replay=0 ignored=0 too_long=0
+002241.723 INFO  analyzer stats readings=150 state=on-wrist link=up dropped_msgs=0
+002241.947 INFO  input    stats ok=280 format=0 signature=0 replay=0 ignored=0 too_long=0
+002251.770 INFO  analyzer stats readings=160 state=on-wrist link=up dropped_msgs=0
+002251.986 INFO  input    stats ok=290 format=0 signature=0 replay=0 ignored=0 too_long=0
+002261.779 INFO  analyzer stats readings=170 state=on-wrist link=up dropped_msgs=0
+002262.012 INFO  input    stats ok=300 format=0 signature=0 replay=0 ignored=0 too_long=0
+002271.781 INFO  analyzer stats readings=180 state=on-wrist link=up dropped_msgs=0
+002272.043 INFO  input    stats ok=310 format=0 signature=0 replay=0 ignored=0 too_long=0
+002281.800 INFO  analyzer stats readings=190 state=on-wrist link=up dropped_msgs=0
+002282.080 INFO  input    stats ok=320 format=0 signature=0 replay=0 ignored=0 too_long=0
+002291.832 INFO  analyzer stats readings=200 state=on-wrist link=up dropped_msgs=0
+002292.222 INFO  input    stats ok=330 format=0 signature=0 replay=0 ignored=0 too_long=0
+002301.882 INFO  analyzer stats readings=210 state=on-wrist link=up dropped_msgs=0
+002302.250 INFO  input    stats ok=340 format=0 signature=0 replay=0 ignored=0 too_long=0
+002311.886 INFO  analyzer stats readings=220 state=on-wrist link=up dropped_msgs=0
+002312.302 INFO  input    stats ok=351 format=0 signature=0 replay=0 ignored=0 too_long=0
+002321.932 INFO  analyzer stats readings=230 state=on-wrist link=up dropped_msgs=0
+002322.314 INFO  input    stats ok=360 format=0 signature=0 replay=0 ignored=0 too_long=0
+002331.964 INFO  analyzer stats readings=240 state=on-wrist link=up dropped_msgs=0
+002332.368 INFO  input    stats ok=371 format=0 signature=0 replay=0 ignored=0 too_long=0
+002341.996 INFO  analyzer stats readings=250 state=on-wrist link=up dropped_msgs=0
+002342.503 INFO  input    stats ok=381 format=0 signature=0 replay=0 ignored=0 too_long=0
+002352.031 INFO  analyzer stats readings=260 state=on-wrist link=up dropped_msgs=0
+002352.541 INFO  input    stats ok=391 format=0 signature=0 replay=0 ignored=0 too_long=0
+002362.080 INFO  analyzer stats readings=270 state=on-wrist link=up dropped_msgs=0
+002362.573 INFO  input    stats ok=401 format=0 signature=0 replay=0 ignored=0 too_long=0
+002372.127 INFO  analyzer stats readings=281 state=on-wrist link=up dropped_msgs=0
+002372.604 INFO  input    stats ok=411 format=0 signature=0 replay=0 ignored=0 too_long=0
+002382.176 INFO  analyzer stats readings=290 state=on-wrist link=up dropped_msgs=0
+002382.643 INFO  input    stats ok=421 format=0 signature=0 replay=0 ignored=0 too_long=0
+002392.226 INFO  analyzer stats readings=301 state=on-wrist link=up dropped_msgs=0
+002392.778 INFO  input    stats ok=431 format=0 signature=0 replay=0 ignored=0 too_long=0
+002402.232 INFO  analyzer stats readings=310 state=on-wrist link=up dropped_msgs=0
+002402.819 INFO  input    stats ok=441 format=0 signature=0 replay=0 ignored=0 too_long=0
+002412.234 INFO  analyzer stats readings=320 state=on-wrist link=up dropped_msgs=0
+002412.854 INFO  input    stats ok=451 format=0 signature=0 replay=0 ignored=0 too_long=0
+002422.237 INFO  analyzer stats readings=331 state=on-wrist link=up dropped_msgs=0
+002422.982 INFO  input    stats ok=461 format=0 signature=0 replay=0 ignored=0 too_long=0
+002432.238 INFO  analyzer stats readings=341 state=on-wrist link=up dropped_msgs=0
+002433.013 INFO  input    stats ok=471 format=0 signature=0 replay=0 ignored=0 too_long=0
+002442.239 INFO  analyzer stats readings=350 state=on-wrist link=up dropped_msgs=0
+002443.060 INFO  input    stats ok=481 format=0 signature=0 replay=0 ignored=0 too_long=0
+002452.286 INFO  analyzer stats readings=360 state=on-wrist link=up dropped_msgs=0
+002453.102 INFO  input    stats ok=491 format=0 signature=0 replay=0 ignored=0 too_long=0
+002462.334 INFO  analyzer stats readings=370 state=on-wrist link=up dropped_msgs=0
+002463.228 INFO  input    stats ok=501 format=0 signature=0 replay=0 ignored=0 too_long=0
+002472.341 INFO  analyzer stats readings=380 state=on-wrist link=up dropped_msgs=0
+002473.271 INFO  input    stats ok=511 format=0 signature=0 replay=0 ignored=0 too_long=0
+002482.390 INFO  analyzer stats readings=390 state=on-wrist link=up dropped_msgs=0
+002483.295 INFO  input    stats ok=521 format=0 signature=0 replay=0 ignored=0 too_long=0
+002492.396 INFO  analyzer stats readings=401 state=on-wrist link=up dropped_msgs=0
+002493.327 INFO  input    stats ok=531 format=0 signature=0 replay=0 ignored=0 too_long=0
+002502.438 INFO  analyzer stats readings=410 state=on-wrist link=up dropped_msgs=0
+002503.472 INFO  input    stats ok=541 format=0 signature=0 replay=0 ignored=0 too_long=0
+002512.488 INFO  analyzer stats readings=420 state=on-wrist link=up dropped_msgs=0
+002513.606 INFO  input    stats ok=551 format=0 signature=0 replay=0 ignored=0 too_long=0
+002522.536 INFO  analyzer stats readings=431 state=on-wrist link=up dropped_msgs=0
+002523.753 INFO  input    stats ok=562 format=0 signature=0 replay=0 ignored=0 too_long=0
+002532.578 INFO  analyzer stats readings=441 state=on-wrist link=up dropped_msgs=0
+002533.790 INFO  input    stats ok=572 format=0 signature=0 replay=0 ignored=0 too_long=0
+002542.590 INFO  analyzer stats readings=451 state=on-wrist link=up dropped_msgs=0
+002543.924 INFO  input    stats ok=582 format=0 signature=0 replay=0 ignored=0 too_long=0
+002552.595 INFO  analyzer stats readings=461 state=on-wrist link=up dropped_msgs=0
+002554.065 INFO  input    stats ok=592 format=0 signature=0 replay=0 ignored=0 too_long=0
+002562.644 INFO  analyzer stats readings=471 state=on-wrist link=up dropped_msgs=0
+002564.198 INFO  input    stats ok=602 format=0 signature=0 replay=0 ignored=0 too_long=0
+002572.653 INFO  analyzer stats readings=481 state=on-wrist link=up dropped_msgs=0
+002574.332 INFO  input    stats ok=612 format=0 signature=0 replay=0 ignored=0 too_long=0
+002582.702 INFO  analyzer stats readings=491 state=on-wrist link=up dropped_msgs=0
+002584.489 INFO  input    stats ok=623 format=0 signature=0 replay=0 ignored=0 too_long=0
+002592.749 INFO  analyzer stats readings=501 state=on-wrist link=up dropped_msgs=0
+002594.521 INFO  input    stats ok=633 format=0 signature=0 replay=0 ignored=0 too_long=0
+002602.758 INFO  analyzer stats readings=511 state=on-wrist link=up dropped_msgs=0
+002604.594 INFO  input    stats ok=643 format=0 signature=0 replay=0 ignored=0 too_long=0
+002612.758 INFO  analyzer stats readings=521 state=on-wrist link=up dropped_msgs=0
+002614.693 INFO  input    stats ok=653 format=0 signature=0 replay=0 ignored=0 too_long=0
+002616.651 WARN  analyzer alarm_unreachable failures=1
+002616.684 WARN  alarm    level_change from=OK to=ALARM reason=analyzer-lost
+002616.687 WARN  alarm    ALARM_SOUNDING reason=analyzer-lost since_ms=0
+002616.689 INFO  alarm    level_change from=ALARM to=OK reason=none
+002622.775 INFO  analyzer stats readings=531 state=on-wrist link=up dropped_msgs=0
+002624.728 INFO  input    stats ok=663 format=0 signature=0 replay=0 ignored=0 too_long=0
+002632.800 INFO  analyzer stats readings=541 state=on-wrist link=up dropped_msgs=0
+002634.862 INFO  input    stats ok=673 format=0 signature=0 replay=0 ignored=0 too_long=0
+002642.811 INFO  analyzer stats readings=551 state=on-wrist link=up dropped_msgs=0
+002644.904 INFO  input    stats ok=683 format=0 signature=0 replay=0 ignored=0 too_long=0
+002652.828 INFO  analyzer stats readings=561 state=on-wrist link=up dropped_msgs=0
+002655.027 INFO  input    stats ok=693 format=0 signature=0 replay=0 ignored=0 too_long=0
+002662.842 INFO  analyzer stats readings=571 state=on-wrist link=up dropped_msgs=0
+002665.072 INFO  input    stats ok=703 format=0 signature=0 replay=0 ignored=0 too_long=0
+002672.842 INFO  analyzer stats readings=581 state=on-wrist link=up dropped_msgs=0
+002675.206 INFO  input    stats ok=713 format=0 signature=0 replay=0 ignored=0 too_long=0
+002682.860 INFO  analyzer stats readings=591 state=on-wrist link=up dropped_msgs=0
+002685.232 INFO  input    stats ok=723 format=0 signature=0 replay=0 ignored=0 too_long=0
+002692.874 INFO  analyzer stats readings=601 state=on-wrist link=up dropped_msgs=0
+002695.423 INFO  input    stats ok=734 format=0 signature=0 replay=0 ignored=0 too_long=0
+002702.888 INFO  analyzer stats readings=611 state=on-wrist link=up dropped_msgs=0
+002705.621 INFO  input    stats ok=744 format=0 signature=0 replay=0 ignored=0 too_long=0
+002712.895 INFO  analyzer stats readings=621 state=on-wrist link=up dropped_msgs=0
+002715.648 INFO  input    stats ok=753 format=0 signature=0 replay=0 ignored=0 too_long=0
+002722.932 INFO  analyzer stats readings=631 state=on-wrist link=up dropped_msgs=0
+002725.803 INFO  input    stats ok=764 format=0 signature=0 replay=0 ignored=0 too_long=0
+002732.972 INFO  analyzer stats readings=641 state=on-wrist link=up dropped_msgs=0
+002735.836 INFO  input    stats ok=774 format=0 signature=0 replay=0 ignored=0 too_long=0
+002742.986 INFO  analyzer stats readings=651 state=on-wrist link=up dropped_msgs=0
+002745.873 INFO  input    stats ok=784 format=0 signature=0 replay=0 ignored=0 too_long=0
+002752.997 INFO  analyzer stats readings=661 state=on-wrist link=up dropped_msgs=0
+002755.904 INFO  input    stats ok=794 format=0 signature=0 replay=0 ignored=0 too_long=0
+002763.005 INFO  analyzer stats readings=671 state=on-wrist link=up dropped_msgs=0
+002765.937 INFO  input    stats ok=804 format=0 signature=0 replay=0 ignored=0 too_long=0
+002773.011 INFO  analyzer stats readings=681 state=on-wrist link=up dropped_msgs=0
+002775.973 INFO  input    stats ok=814 format=0 signature=0 replay=0 ignored=0 too_long=0
+002783.053 INFO  analyzer stats readings=691 state=on-wrist link=up dropped_msgs=0
+002786.009 INFO  input    stats ok=824 format=0 signature=0 replay=0 ignored=0 too_long=0
+002793.077 INFO  analyzer stats readings=701 state=on-wrist link=up dropped_msgs=0
+002796.043 INFO  input    stats ok=834 format=0 signature=0 replay=0 ignored=0 too_long=0
+002803.118 INFO  analyzer stats readings=711 state=on-wrist link=up dropped_msgs=0
+002806.188 INFO  input    stats ok=844 format=0 signature=0 replay=0 ignored=0 too_long=0
+002813.159 INFO  analyzer stats readings=721 state=on-wrist link=up dropped_msgs=0
+002816.309 INFO  input    stats ok=854 format=0 signature=0 replay=0 ignored=0 too_long=0
+002823.182 INFO  analyzer stats readings=731 state=on-wrist link=up dropped_msgs=0
+002826.468 INFO  input    stats ok=865 format=0 signature=0 replay=0 ignored=0 too_long=0
+002833.214 INFO  analyzer stats readings=741 state=on-wrist link=up dropped_msgs=0
+002836.503 INFO  input    stats ok=875 format=0 signature=0 replay=0 ignored=0 too_long=0
+002843.218 INFO  analyzer stats readings=752 state=on-wrist link=up dropped_msgs=0
+002846.540 INFO  input    stats ok=885 format=0 signature=0 replay=0 ignored=0 too_long=0
+002853.227 INFO  analyzer stats readings=761 state=on-wrist link=up dropped_msgs=0
+002856.571 INFO  input    stats ok=895 format=0 signature=0 replay=0 ignored=0 too_long=0
+002863.237 INFO  analyzer stats readings=772 state=on-wrist link=up dropped_msgs=0
+002866.603 INFO  input    stats ok=905 format=0 signature=0 replay=0 ignored=0 too_long=0
+002873.267 INFO  analyzer stats readings=782 state=on-wrist link=up dropped_msgs=0
+002876.637 INFO  input    stats ok=915 format=0 signature=0 replay=0 ignored=0 too_long=0
+002883.270 INFO  analyzer stats readings=791 state=on-wrist link=up dropped_msgs=0
+002886.670 INFO  input    stats ok=924 format=0 signature=0 replay=0 ignored=0 too_long=0
+002893.286 INFO  analyzer stats readings=801 state=on-wrist link=up dropped_msgs=0
+002896.708 INFO  input    stats ok=935 format=0 signature=0 replay=0 ignored=0 too_long=0
+002903.305 INFO  analyzer stats readings=812 state=on-wrist link=up dropped_msgs=0
+002906.740 INFO  input    stats ok=945 format=0 signature=0 replay=0 ignored=0 too_long=0
+002913.308 INFO  analyzer stats readings=822 state=on-wrist link=up dropped_msgs=0
+002916.778 INFO  input    stats ok=955 format=0 signature=0 replay=0 ignored=0 too_long=0
+002923.328 INFO  analyzer stats readings=831 state=on-wrist link=up dropped_msgs=0
+002926.810 INFO  input    stats ok=965 format=0 signature=0 replay=0 ignored=0 too_long=0
+002933.361 INFO  analyzer stats readings=842 state=on-wrist link=up dropped_msgs=0
+002936.841 INFO  input    stats ok=975 format=0 signature=0 replay=0 ignored=0 too_long=0
+002943.374 INFO  analyzer stats readings=851 state=on-wrist link=up dropped_msgs=0
+002946.887 INFO  input    stats ok=985 format=0 signature=0 replay=0 ignored=0 too_long=0
+002953.392 INFO  analyzer stats readings=862 state=on-wrist link=up dropped_msgs=0
+002956.912 INFO  input    stats ok=995 format=0 signature=0 replay=0 ignored=0 too_long=0
+002963.412 INFO  analyzer stats readings=872 state=on-wrist link=up dropped_msgs=0
+002967.045 INFO  input    stats ok=1005 format=0 signature=0 replay=0 ignored=0 too_long=0
+002973.433 INFO  analyzer stats readings=882 state=on-wrist link=up dropped_msgs=0
+002977.092 INFO  input    stats ok=1015 format=0 signature=0 replay=0 ignored=0 too_long=0
+002983.453 INFO  analyzer stats readings=891 state=on-wrist link=up dropped_msgs=0
+002987.128 INFO  input    stats ok=1025 format=0 signature=0 replay=0 ignored=0 too_long=0
+002993.469 INFO  analyzer stats readings=901 state=on-wrist link=up dropped_msgs=0
+002997.170 INFO  input    stats ok=1035 format=0 signature=0 replay=0 ignored=0 too_long=0
+003003.472 INFO  analyzer stats readings=911 state=on-wrist link=up dropped_msgs=0
+003007.194 INFO  input    stats ok=1045 format=0 signature=0 replay=0 ignored=0 too_long=0
+003013.523 INFO  analyzer stats readings=922 state=on-wrist link=up dropped_msgs=0
+003017.331 INFO  input    stats ok=1055 format=0 signature=0 replay=0 ignored=0 too_long=0
+003023.536 INFO  analyzer stats readings=931 state=on-wrist link=up dropped_msgs=0
+003027.359 INFO  input    stats ok=1065 format=0 signature=0 replay=0 ignored=0 too_long=0
+003033.585 INFO  analyzer stats readings=942 state=on-wrist link=up dropped_msgs=0
+003037.505 INFO  input    stats ok=1075 format=0 signature=0 replay=0 ignored=0 too_long=0
+003043.601 INFO  analyzer stats readings=951 state=on-wrist link=up dropped_msgs=0
+003047.652 INFO  input    stats ok=1086 format=0 signature=0 replay=0 ignored=0 too_long=0
+003053.633 INFO  analyzer stats readings=962 state=on-wrist link=up dropped_msgs=0
+003057.686 INFO  input    stats ok=1096 format=0 signature=0 replay=0 ignored=0 too_long=0
+003063.652 INFO  analyzer stats readings=972 state=on-wrist link=up dropped_msgs=0
+003067.721 INFO  input    stats ok=1106 format=0 signature=0 replay=0 ignored=0 too_long=0
+003073.697 INFO  analyzer stats readings=982 state=on-wrist link=up dropped_msgs=0
+003077.753 INFO  input    stats ok=1116 format=0 signature=0 replay=0 ignored=0 too_long=0
+003083.705 INFO  analyzer stats readings=992 state=on-wrist link=up dropped_msgs=0
+003087.788 INFO  input    stats ok=1126 format=0 signature=0 replay=0 ignored=0 too_long=0
+003093.716 INFO  analyzer stats readings=1002 state=on-wrist link=up dropped_msgs=0
+003097.827 INFO  input    stats ok=1136 format=0 signature=0 replay=0 ignored=0 too_long=0
+003103.730 INFO  analyzer stats readings=1012 state=on-wrist link=up dropped_msgs=0
+003107.955 INFO  input    stats ok=1146 format=0 signature=0 replay=0 ignored=0 too_long=0
+003113.753 INFO  analyzer stats readings=1022 state=on-wrist link=up dropped_msgs=0
+003117.993 INFO  input    stats ok=1156 format=0 signature=0 replay=0 ignored=0 too_long=0
+003123.220 WARN  analyzer link_lost last_hr=79
+003123.220 INFO  alarm    level_change from=OK to=WARN reason=signal-lost
+003123.435 INFO  input    peer_closed accepted=1157
+003123.436 INFO  analyzer link_msg up=0
+003123.769 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003128.059 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003133.797 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003138.109 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003143.827 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003148.159 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003153.842 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003158.209 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003163.878 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003168.259 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003173.906 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003178.309 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003183.940 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003188.359 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003193.968 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003198.409 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003204.001 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003208.459 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003214.033 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003218.509 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003224.065 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003228.559 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003234.088 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003238.609 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003244.116 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003248.659 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003254.117 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003258.709 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003264.118 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003268.759 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003274.146 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003278.809 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003284.174 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003288.859 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003294.202 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003298.909 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003304.230 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003308.959 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003314.258 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003319.009 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003324.286 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003329.059 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003334.314 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003339.109 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003344.342 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003349.159 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003354.370 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003359.209 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003364.398 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003369.259 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003374.432 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003379.309 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003384.466 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003389.359 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003394.494 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003399.409 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003404.522 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003409.459 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003414.550 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003419.519 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003424.579 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003429.569 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003434.607 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003439.619 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003444.635 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003449.669 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003454.663 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003459.719 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003464.691 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003469.769 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003474.719 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003479.819 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003484.747 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003489.869 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003494.775 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003499.919 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003504.803 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003509.969 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003514.831 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003520.019 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003524.859 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003530.069 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003534.887 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003540.119 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003544.936 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003550.169 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003554.968 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003560.219 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003565.011 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003570.269 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003575.043 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003580.319 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003585.073 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003590.369 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003595.101 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003600.419 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003605.129 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003610.469 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003615.172 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003620.519 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003625.200 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003630.569 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003635.228 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003640.619 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003645.258 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003650.669 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003655.286 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003660.719 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003665.314 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003670.769 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003675.342 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003680.819 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003685.370 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003690.869 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003695.398 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003700.919 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003705.426 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003710.969 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003715.455 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003721.019 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003725.483 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003731.069 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003735.511 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003741.119 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003745.539 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003751.169 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003755.567 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003761.219 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003765.608 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003771.269 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003775.636 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003781.319 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003785.664 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003791.369 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003795.692 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003801.419 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003805.720 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003811.469 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003815.748 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003821.519 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003825.776 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003831.569 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003835.804 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003841.619 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003845.832 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003851.669 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003855.860 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003861.719 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003865.888 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003871.769 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003875.916 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003881.819 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003885.944 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003891.869 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003895.972 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003901.919 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003906.000 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003911.969 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003916.028 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003922.019 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003926.056 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003932.069 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003936.084 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003942.119 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003946.124 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003952.169 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003956.153 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003962.219 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003966.182 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003972.269 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003976.210 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003982.319 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003986.239 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+003992.369 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+003996.267 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004002.419 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004006.295 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004012.469 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004016.323 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004022.519 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004026.351 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004032.569 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004036.379 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004042.619 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004046.407 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004052.669 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004056.435 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004062.719 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004066.463 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004072.769 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004076.491 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004082.819 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004086.519 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004092.869 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004096.547 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004102.919 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004106.575 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004112.969 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004116.603 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004123.019 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004126.640 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004133.069 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004136.670 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004143.119 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004146.704 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004153.169 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004156.732 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004163.219 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004166.760 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004173.269 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004176.788 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004183.319 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004186.818 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004193.369 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004196.824 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004203.419 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004206.837 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004213.469 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004216.865 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004223.519 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004226.893 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004233.569 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004236.893 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004243.619 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004246.897 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004253.669 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004256.929 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004263.719 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004266.961 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004273.769 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004276.993 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004283.819 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004287.015 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004293.869 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004297.058 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004303.919 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004307.059 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004313.969 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004317.087 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004324.019 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004327.115 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004334.069 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004337.143 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004344.119 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004347.171 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
+004354.169 INFO  input    stats ok=1157 format=0 signature=0 replay=0 ignored=0 too_long=0
+004357.199 INFO  analyzer stats readings=1027 state=on-wrist link=lost dropped_msgs=0
