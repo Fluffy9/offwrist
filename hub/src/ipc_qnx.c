@@ -1,10 +1,9 @@
 /*
  * QNX native backend: name_attach / MsgReceive / MsgReply / MsgSend.
- * NOT compiled or run by the author (no QNX toolchain was available when this was written):
- * built from the documented API, then checked with a stub header for typos only. Build with
- *   make IPC=qnx CC="qcc -Vgcc_ntoaarch64le" CFLAGS="-std=gnu11 -O2 -Wall -Iinclude"
- * and fall back to the default IPC=posix build if anything in here misbehaves; the POSIX
- * backend also runs on QNX and is the one covered by tests.
+ * Not run on the Pi yet. The hub that ran there uses POSIX sockets (ipc_posix.c),
+ * which is also what the tests cover. Build this backend with
+ *   make pi-native-ipc
+ * and use the default build if anything in here misbehaves.
  *
  * Semantics differ from the POSIX backend in one way that matters: MsgSend is synchronous,
  * so a sender is blocked until the receiver replies. Every receiver therefore must reply to

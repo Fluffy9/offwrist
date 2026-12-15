@@ -20,7 +20,7 @@ Offwrist treats both as alarms:
 ## Why QNX
 
 - **Process isolation.** Each part of the hub is a separate process with its own memory, the same way QNX itself runs drivers and services. A crash in one part cannot take the alarm down with it. In the demo, the band-off detector is killed with `kill -9` while the alarm is going. The alarm keeps going and the detector is back up in 52 ms.
-- **Real-time scheduling.** With two processes keeping the CPU busy, the hub added at most 0.7 ms (usually 0.3 ms) between the deciding reading arriving and the alarm changing.
+- **Latency under load.** With two processes keeping the CPU busy, the hub added at most 0.7 ms (usually 0.3 ms) between the deciding reading arriving and the alarm changing. That measurement used normal priority and POSIX sockets. `QB_RT_PRIO` is written and has not been tested on the Pi.
 - **A path to a real product.** The same QNX 8.0 kernel ships as QNX OS for Safety, which is certified for medical device software (IEC 62304 Class C). A real version of this device could move to that without rewriting the design.
 
 ## What's in the demo video
@@ -60,8 +60,8 @@ flowchart LR
 | `qb_input` | Listens for the phone. Only accepts connections from local network addresses, checks each reading's signature, rejects replayed readings and anything malformed. If the phone disconnects, it tells the analyzer instead of going silent. |
 | `qb_analyzer` | Decides whether the band is on the wrist, off the wrist, or unknown. Sends its status to the alarm 4 times a second. That status is also its heartbeat. |
 | `qb_alarm` | Owns the alarm level. Raises the alarm when the band is off, and also when the analyzer goes silent. |
-| `qb_super` | Starts the others and restarts any that die. Logs how each one ended. |
-| `qb_display` | Draws the status full screen on the Pi's display using QNX Screen. Read-only. |
+| `qb_super` | Starts input, analyzer, alarm and the status page, and restarts any of those that die. Logs how each one ended. |
+| `qb_display` | Draws the status full screen on the Pi's display using QNX Screen. Read-only. Started separately, not by `qb_super`. |
 | `qb_http` | A read-only web page for a carer's phone on the same network. It can beep and vibrate the phone while the alarm is on. |
 
 The processes only talk through small fixed-size messages (`hub/include/qb_msg.h`), so they cannot corrupt each other's memory, and any one of them can be killed and restarted on its own.
@@ -140,7 +140,7 @@ make test       # unit tests, about 270 checks
 make e2e        # end-to-end tests, about 2 minutes
 ```
 
-`make e2e` starts the real processes, sends signed readings over TCP, and then breaks things on purpose: it hangs the analyzer, kills each process, sends readings with bad signatures, and checks that the alarm reacts correctly every time. Rejecting replayed readings is covered by the unit tests. The same tests run on GitHub Actions on every push.
+`make e2e` starts the real processes, sends signed readings over TCP, and then breaks things on purpose: it hangs the analyzer, kills each process, sends readings with bad signatures, and checks that the alarm reacts correctly every time. Rejecting replayed readings is covered by the unit tests. `.github/workflows/ci.yml` runs the same tests on every push.
 
 ### Hub on QNX
 
@@ -157,7 +157,7 @@ make pi                             # builds every process into build-pi/
 Copy `build-pi/*` and `deploy/*.sh` into one folder on the Pi, for example `~/projects/qnx/bin/`. Put the shared key (the same text as in the phone app) in a file called `key.txt` in that folder, then:
 
 ```
-sh run.sh 5555          # starts the supervisor and all processes, listening for the phone on port 5555
+sh run.sh 5555          # starts the supervisor: input, analyzer, alarm and the status page, on port 5555
 ./qbctl status          # in a second SSH session
 ```
 
@@ -208,6 +208,8 @@ Every process logs one line per event in the same format (`<seconds> LEVEL proce
 - The band-off thresholds come from one person and one band. A cold room, a warm room, or a band worn over a sleeve may need different values.
 - The Pi doesn't make a sound yet. The alarm shows on the hub screen, and the status page can beep a phone. Sound from the Pi itself would hook in through `QB_ALARM_CMD`, which runs a command on every alarm change.
 - QNX native message passing (`ipc_qnx.c`) and raised real-time priorities (`QB_RT_PRIO`) are written but haven't been tested on the Pi. All the numbers above are from the POSIX-socket version at normal priority.
+- The off-wrist latch is kept in the alarm process. Killing the analyzer and then killing `qb_alarm` drops it. The Pi crash test and the end-to-end test each kill one of those processes, not both in that order.
+- A lost phone link is a warning (`WARN`). Set `QB_LINK_ESCALATE_MS` if a long silence should become an alarm. The default leaves it as a warning.
 - Only one band and one phone per hub.
 
 ## What's next
