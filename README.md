@@ -140,7 +140,7 @@ make test       # unit tests, about 270 checks
 make e2e        # end-to-end tests, about 2 minutes
 ```
 
-`make e2e` starts the real processes, sends signed readings over TCP, and then breaks things on purpose: it hangs the analyzer, kills each process, sends readings with bad signatures, and checks that the alarm reacts correctly every time. Rejecting replayed readings is covered by the unit tests. `.github/workflows/ci.yml` runs the same tests on every push.
+`make e2e` starts the real processes, sends signed readings over TCP, and then breaks things on purpose: it hangs the analyzer, kills each process, sends readings with bad signatures, and checks that the alarm reacts correctly every time. Rejecting replayed readings is covered by the unit tests.
 
 ### Hub on QNX
 
